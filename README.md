@@ -59,7 +59,7 @@ To control the status of the given lamp by using two-way switches.
 
 ### Circuit Diagram
 
-<img width="1095" height="550" alt="Direct connection" src="https://github.com/user-attachments/assets/68e8476b-f1f3-4b99-96f6-9fc0c8406d44" />
+<img width="1015" height="657" alt="Screenshot 2026-12-05 224726" src="https://github.com/user-attachments/assets/09e56e42-83a4-41fd-9e95-a043e2eba03b" />
 
 
 ### Tabulation 1
@@ -77,7 +77,8 @@ To control the status of the given lamp by using two-way switches.
 
 ### Circuit Diagram
 
-<img width="998" height="444" alt="2 way switch" src="https://github.com/user-attachments/assets/6e7bcbd5-d300-44d1-9d5e-4ac69eab1963" />
+<img width="893" height="599" alt="Screenshot 2026-12-05 224737" src="https://github.com/user-attachments/assets/fab9988c-86bb-40d1-b50a-b807eb4022ad" />
+
 
 
 ### Tabulation 2
